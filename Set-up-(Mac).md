@@ -1,0 +1,1 @@
+set up for Mac (whatever fixes we had)
