@@ -7,8 +7,8 @@ Install Vagrant: https://www.vagrantup.com/downloads.html
 Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
 
 Run cygwin shell, then enter commands:
-vagrant --version
-            Should display a valid version number if vagrant and cygwin are installed properly.
+    vagrant --version
+>Should display a valid version number if vagrant and cygwin are installed properly.
    
 Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. For documentation purposes I’ll refer to this folder as C:\projects\vb_box_defs. Using the cygwin shell window, make that folder your working directory:
         cd /cygdrive/c/projects/vb_box_defs
