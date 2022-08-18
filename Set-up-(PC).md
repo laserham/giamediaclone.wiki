@@ -54,6 +54,6 @@ If you can connect to the named URL, your VM and website are up and running. Gre
 
 See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
 
-``[192.168.88.88 drupalvm.test/user](192.168.88.88 drupalvm.test/user)``
+``192.168.88.88 drupalvm.test/user``
 
 On most running GIAMedia sites, a user menu has been added for the anonymous user that places “login” and “register” links at the top right of the main page of the website. But not here, so you need to know the URL to login.
