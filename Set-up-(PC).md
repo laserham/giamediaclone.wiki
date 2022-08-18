@@ -26,7 +26,8 @@ Using your browser, download the drupal-vm software:
 Customize DrupalVM to run the GIAMedia Drupal configuration. I have provided a replacement configuration file for you to use with DrupalVM that specifies how the VM will set up the Drupal site. Download it to your computer and store it in the DrupalVM folder created above. Make sure it is named config.yml.
     
 Using a command shell (cygwin if running on Windows 10), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM. If things work as expected, it will take a while to download and run a basic virtual server and then to install and do initial configuration of the software that runs the Drupal server.
-        >cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4 (adapt this path as needed)
+
+>cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4 (adapt this path as needed)
         
     vagrant up
 >May have to do this twice: once to install vagrant plugins and then once more to run with those plugins installed. This may take a while because it downloads a vagrant VM image (drupal-vm). Should see a “successfully added box” message.
