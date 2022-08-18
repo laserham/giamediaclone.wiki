@@ -8,12 +8,12 @@
 
 4. Run cygwin shell, then enter commands
 
-    vagrant --version
+``vagrant --version``
 >Should display a valid version number if vagrant and cygwin are installed properly.
    
 5. Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
         
-    cd /cygdrive/c/projects/vb_box_defs
+``cd /cygdrive/c/projects/vb_box_defs``
 >Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\).
         
 6. Using your browser, download the drupal-vm software:
@@ -25,13 +25,13 @@
     
 7. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
 
-8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM:
+8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM.
     
-    cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4
+``cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4``
 
 >cd - change directory - you may have to adapt the path to match your file names.
 
-    vagrant up
+``vagrant up``
 
 >starts vagrant. You may have to do this twice to install all the necessary components.
 
@@ -40,7 +40,7 @@ The first time you set up a VM using Vagrant, it will attempt to set up virtual 
 
 Now connect to a command shell on the vagrant VM. The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands.
 
-    vagrant ssh
+``vagrant ssh``
 
 Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
 
@@ -48,12 +48,12 @@ Try to connect to: http://drupalvm.test/. If that fails, try to connect to the s
 
 If you can connect to the named URL, your VM and website are up and running. Great! If you can only connect to the site using the IP address directly, the provisioning failed to automatically update your (host) computers configuration to recognize the web site’s address. You can do this manually by using a text editor to add the following line to the /etc/hosts file on your computer:
 
-    192.168.88.88 drupalvm.test
+``192.168.88.88 drupalvm.test``
 
 Test the named URL again. You should be able to connect to the VM’s web site now.
 
 See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
 
-    192.168.88.88 drupalvm.test/user
+``192.168.88.88 drupalvm.test/user``
 
 On most running GIAMedia sites, a user menu has been added for the anonymous user that places “login” and “register” links at the top right of the main page of the website. But not here, so you need to know the URL to login.
