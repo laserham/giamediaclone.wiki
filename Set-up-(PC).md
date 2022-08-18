@@ -1,36 +1,39 @@
-Install cygwin shell (for bash shell): Basic software only needed. https://www.cygwin.com/
+1. Install cygwin shell (for bash shell): Basic software only needed. https://www.cygwin.com/
 
 > Note that running the cygwin shell “as administrator” prevents some pop-ups during provisioning the first time or two you run the guest but it seems you can run the cygwin shell normally and it will set up networking properly as long as you can provide the administrative password on your computer.
     
-Install Vagrant: https://www.vagrantup.com/downloads.html
+2. Install Vagrant: https://www.vagrantup.com/downloads.html
    
-Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
+3. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
 
-Run cygwin shell, then enter commands
+4. Run cygwin shell, then enter commands
 
     vagrant --version
 >Should display a valid version number if vagrant and cygwin are installed properly.
    
-Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. For documentation purposes I’ll refer to this folder as C:\projects\vb_box_defs. Using the cygwin shell window, make that folder your working directory:
+5. Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
         
     cd /cygdrive/c/projects/vb_box_defs
->Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\). I will use the forward slash in path names because that will be correct in both the cygwin window on Windows and in the Linux shell of the guest VM running the Drupal website.
+>Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\).
         
-Using your browser, download the drupal-vm software:
+6. Using your browser, download the drupal-vm software:
             Visit https://github.com/geerlingguy/drupal-vm
             Find the “latest release information” on the project page and click on the release number.
             On the page shown scroll down to the “release assets”. Find the source ZIP. Right click and download it. Navigate to the folder created above and save the download there. You should now have a file named something like drupal-vm-6.0.4.zip stored in the vb_box_defs folder (the version number portion of the name, 6.0.4, may change).
         unzip drupal-vm-6.0.4.zip
             Adjust the name of the downloaded zip file as needed. This will unpack the downloaded software into a folder called something like drupal-vm-6.0.4.
     
-Customize DrupalVM to run the GIAMedia Drupal configuration. I have provided a replacement configuration file for you to use with DrupalVM that specifies how the VM will set up the Drupal site. Download it to your computer and store it in the DrupalVM folder created above. Make sure it is named config.yml.
-    
-Using a command shell (cygwin if running on Windows 10), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM. If things work as expected, it will take a while to download and run a basic virtual server and then to install and do initial configuration of the software that runs the Drupal server.
+7. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
 
->cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4 (adapt this path as needed)
-        
+8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM:
+    
+    cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4
+
+>cd - change directory - you may have to adapt the path to match your file names.
+
     vagrant up
->May have to do this twice: once to install vagrant plugins and then once more to run with those plugins installed. This may take a while because it downloads a vagrant VM image (drupal-vm). Should see a “successfully added box” message.
+
+>starts vagrant. You may have to do this twice to install all the necessary components.
 
 The first time you set up a VM using Vagrant, it will attempt to set up virtual networking (within your host computer). This is necessary so that your browser and terminal window can connect to the VM. You will probably be prompted to enter an administrative password on your host computer to grant permission for this virtual network to be set up.
 
