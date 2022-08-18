@@ -1,10 +1,10 @@
-1. Install cygwin shell (for bash shell): Basic software only needed. https://www.cygwin.com/
+1. Install [Cygwin Shell (basic software)](https://www.cygwin.com/)
 
 > Note that running the cygwin shell “as administrator” prevents some pop-ups during provisioning the first time or two you run the guest but it seems you can run the cygwin shell normally and it will set up networking properly as long as you can provide the administrative password on your computer.
     
-2. Install Vagrant: https://www.vagrantup.com/downloads.html
+2. [Install Vagrant](https://www.vagrantup.com/downloads.html).
    
-3. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
+3. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 
 4. Run cygwin shell, then enter commands
 
@@ -54,6 +54,6 @@ If you can connect to the named URL, your VM and website are up and running. Gre
 
 See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
 
-``192.168.88.88 drupalvm.test/user``
+``[192.168.88.88 drupalvm.test/user](192.168.88.88 drupalvm.test/user)``
 
 On most running GIAMedia sites, a user menu has been added for the anonymous user that places “login” and “register” links at the top right of the main page of the website. But not here, so you need to know the URL to login.
