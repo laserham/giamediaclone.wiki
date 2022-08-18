@@ -1,31 +1,25 @@
-1. Install cygwin shell (for bash shell): Basic software only needed. https://www.cygwin.com/
-
-> Note that running the cygwin shell “as administrator” prevents some pop-ups during provisioning the first time or two you run the guest but it seems you can run the cygwin shell normally and it will set up networking properly as long as you can provide the administrative password on your computer.
-    
-2. Install Vagrant: https://www.vagrantup.com/downloads.html
+1. Install Vagrant: https://www.vagrantup.com/downloads.html
    
-3. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
+2. Install VirtualBox: https://www.virtualbox.org/wiki/Downloads
 
-4. Run cygwin shell, then enter commands
-
+3. Run the shell and then enter commands
 ``vagrant --version``
 >Should display a valid version number if vagrant and cygwin are installed properly.
    
-5. Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
+4. Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
         
 ``cd /cygdrive/c/projects/vb_box_defs``
->Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\).
         
-6. Using your browser, download the drupal-vm software:
+5. Using your browser, download the drupal-vm software:
             Visit https://github.com/geerlingguy/drupal-vm
             Find the “latest release information” on the project page and click on the release number.
             On the page shown scroll down to the “release assets”. Find the source ZIP. Right click and download it. Navigate to the folder created above and save the download there. You should now have a file named something like drupal-vm-6.0.4.zip stored in the vb_box_defs folder (the version number portion of the name, 6.0.4, may change).
         unzip drupal-vm-6.0.4.zip
             Adjust the name of the downloaded zip file as needed. This will unpack the downloaded software into a folder called something like drupal-vm-6.0.4.
     
-7. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
+6. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
 
-8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM.
+7. Using a command shell, change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM.
     
 ``cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4``
 
@@ -38,11 +32,11 @@
 The first time you set up a VM using Vagrant, it will attempt to set up virtual networking (within your host computer). This is necessary so that your browser and terminal window can connect to the VM. You will probably be prompted to enter an administrative password on your host computer to grant permission for this virtual network to be set up.
 
 
-Now connect to a command shell on the vagrant VM. The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands.
+8. Now connect to a command shell on the vagrant VM. The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands.
 
 ``vagrant ssh``
 
-Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
+9. Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
 
 Try to connect to: http://drupalvm.test/. If that fails, try to connect to the site using the IP address configured on the virtual network: http://192.168.88.88/.
 
@@ -50,7 +44,7 @@ If you can connect to the named URL, your VM and website are up and running. Gre
 
 ``192.168.88.88 drupalvm.test``
 
-Test the named URL again. You should be able to connect to the VM’s web site now.
+10. Test the named URL again. You should be able to connect to the VM’s web site now.
 
 See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
 
