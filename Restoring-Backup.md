@@ -8,16 +8,16 @@ The first two are the most important. The “db_dump” contains a backup of the
 
 Connect to a shell in the VM (vagrant ssh) and using the command line with the giamedia folder as your current working directory, run the following commands:
 
-sudo chmod -R u+w web
-rm -r web
-tar zxvf backups/drupal_web_backup.tar.gz
+    sudo chmod -R u+w web
+    rm -r web
+    tar zxvf backups/drupal_web_backup.tar.gz
 
-drush sql:drop -y
-drush sql:query --file=/var/www/drupalvm/giamedia/backups/drupal_db_dump_sql.gz
+    drush sql:drop -y
+    drush sql:query --file=/var/www/drupalvm/giamedia/backups/drupal_db_dump_sql.gz
 
-sudo chmod -R u+w private
-rm -r private
-tar zxvf backups/drupal_private_backup.tar.gz
+    sudo chmod -R u+w private
+    rm -r private
+    tar zxvf backups/drupal_private_backup.tar.gz
 
 composer install --no-dev
 drush updatedb
