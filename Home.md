@@ -1,1 +1,5 @@
 GIAMedia is a bundle of Drupal core and selected modules (with one or two software fixes) and includes a custom mapping theme for use as a self-hosted (or cloud-hosted) geographic data collection platform to be used in community-engaged teaching, collaborative data collection and for creating geographic narratives, among other possible uses. It leverages Drupal's extensive content management capabilities (structured, extensible multimedia document types, flexible indexing and search capabilities, and other nice features like revision management and upload file auditing) and its developing features for managing geographic locations and creating data feeds for mapping (based on the Geofield module and views).
+
+This particular Wiki covers materials used throughout a workshop designed to help people run their own GIAMedia test sites with demo material based on an On the Land Project that featured "users" mapping "visits." 
+
+[Insert Image]
