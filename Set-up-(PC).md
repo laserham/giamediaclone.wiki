@@ -16,10 +16,9 @@
 ``cd /cygdrive/c/projects/vb_box_defs``
 >Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\).
         
-6. Using your browser, download the drupal-vm software:
-            Visit https://github.com/geerlingguy/drupal-vm
-            Find the “latest release information” on the project page and click on the release number.
-            On the page shown scroll down to the “release assets”. Find the source ZIP. Right click and download it. Navigate to the folder created above and save the download there. You should now have a file named something like drupal-vm-6.0.4.zip stored in the vb_box_defs folder (the version number portion of the name, 6.0.4, may change).
+6. Using your browser, download the drupal-vm software: Visit https://github.com/geerlingguy/drupal-vm, unzip drupal-vm-6.0.4.zip, and adjust the name as needed.
+>Find the “latest release information” on the project page and click on the release number.
+>On the page shown scroll down to the “release assets”. Find the source ZIP. Right click and download it. Navigate to the folder created above and save the >download there. You should now have a file named something like drupal-vm-6.0.4.zip stored in the vb_box_defs folder (the version number portion of the >name, 6.0.4, may change).
         unzip drupal-vm-6.0.4.zip
             Adjust the name of the downloaded zip file as needed. This will unpack the downloaded software into a folder called something like drupal-vm-6.0.4.
     
