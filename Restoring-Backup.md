@@ -19,5 +19,7 @@ Connect to a shell in the VM (vagrant ssh) and using the command line with the g
     rm -r private
     tar zxvf backups/drupal_private_backup.tar.gz
 
-composer install --no-dev
-drush updatedb
+    composer install --no-dev
+    drush updatedb
+
+Now that this is completed, you can check out your site again and see the GIAMedia demo. 
