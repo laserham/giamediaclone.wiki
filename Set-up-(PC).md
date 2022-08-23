@@ -24,7 +24,7 @@
     
 7. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
 
-8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then use the vagrant software to create the VM and set up the GIAMedia Drupal server on the VM.
+8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then start vagrant to create the VM and set up the GIAMedia Drupal server on the VM.
     
 ``cd /cygdrive/c/projects/vb_box_defs/drupal-vm-6.0.4``
 
@@ -32,26 +32,25 @@
 
 ``vagrant up``
 
->starts vagrant. You may have to do this twice to install all the necessary components.
-
-The first time you set up a VM using Vagrant, it will attempt to set up virtual networking (within your host computer). This is necessary so that your browser and terminal window can connect to the VM. You will probably be prompted to enter an administrative password on your host computer to grant permission for this virtual network to be set up.
+>The first time you set up a VM using Vagrant, it will attempt to set up virtual networking (within your host computer). This is necessary so that your >browser and terminal window can connect to the VM. You will probably be prompted to enter an administrative password on your host computer to grant >permission for this virtual network to be set up.
 
 
-9. Now connect to a command shell on the vagrant VM. The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands.
+9. Now connect to a command shell on the vagrant VM. 
+``vagrant ssh`` 
+The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands. Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
 
-``vagrant ssh``
 
 Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
 
 10. Try to connect to: http://drupalvm.test/. If that fails, try to connect to the site using the IP address configured on the virtual network: http://192.168.88.88/.
 
-If you can connect to the named URL, your VM and website are up and running. Great! If you can only connect to the site using the IP address directly, the provisioning failed to automatically update your (host) computers configuration to recognize the web site’s address. You can do this manually by using a text editor to add the following line to the /etc/hosts file on your computer:
+>If you can connect to the named URL, your VM and website are up and running. Great! If you can only connect to the site using the IP address directly, the >provisioning failed to automatically update your (host) computers configuration to recognize the web site’s address. You can do this manually by using a >text editor to add the following line to the /etc/hosts file on your computer:
 
 ``192.168.88.88 drupalvm.test``
 
 11. Test the named URL again. You should be able to connect to the VM’s web site now.
 
-See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
+>See section 3 below for the administrative user account and password for the website. To login in add /user to the website URL.
 
 ``192.168.88.88 drupalvm.test/user``
 
