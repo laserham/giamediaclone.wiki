@@ -23,6 +23,7 @@
             Adjust the name of the downloaded zip file as needed. This will unpack the downloaded software into a folder called something like drupal-vm-6.0.4.
     
 7. Customize DrupalVM to run the GIAMedia Drupal configuration. [link to custom config file]
+>Download the Config file and then put it into the DrupalVM folder.
 
 8. Using a command shell (Cygwin), change your working directory to be the folder just created that now contains the custom GIAMedia config.yml file. Then start vagrant to create the VM and set up the GIAMedia Drupal server on the VM.
     
