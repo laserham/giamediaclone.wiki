@@ -1,0 +1,36 @@
+**test topic**
+
+### Step 1. Create Local Git Files ###
+
+1. Create your Git Directory - Initialize the repository. The goal here is to create the directory that you will be pushing into Github. This is different from your working directory that will contain all of your changes in real time. When you push your changes, it will alter this directory to match your working director and then you will commit these changes to Github (where one may pull the changes from). 
+
+``cd /the giamedia directory/``
+
+``git init``
+>this initializes the empty repository where all of your Git information will be stored
+>for more information, run the command ``git help init``
+
+2.  Get your files into the repository.
+
+type ``git status`` to see all of the files that are not yet added to the repository - those listed in red.
+
+``git add.`` will add all of those files to the repository. you can type ``git status`` again and the prior files should be green. 
+
+3. Commit the repository to git.
+finally, commit this with ``git commit -m``
+>this will push the git repository to the main branch of your Git repository.
+
+
+
+### Step 2. Create a remote, empty folder/repository on Github.### 
+
+    Login to your Github account.
+
+    At the top right of any Github page, you should see a '+' icon. Click that, then select 'New Repository'.
+
+    Give your repository a name--ideally the same name as your local project. If I'm building a travel application, its folder will be called 'travel-app' on my computer, and 'travel-app' will be the Github repository name as well.
+
+    Click 'Create Repository'. The next screen you see will be important, so don't close it.
+
+### Step 3. Connect Local Files to Github ###
+
