@@ -17,12 +17,12 @@ type ``git status`` to see all of the files that are not yet added to the reposi
 ``git add.`` will add all of those files to the repository. you can type ``git status`` again and the prior files should be green. 
 
 3. Commit the repository to git.
-finally, commit this with ``git commit -m``
->this will push the git repository to the main branch of your Git repository.
+finally, commit this with ``git commit -m initial commit``
+
+>troubleshoot any error messages.
 
 
-
-### Step 2. Create a remote, empty folder/repository on Github.### 
+### Step 2. Create a remote, empty folder/repository on Github. ### 
 
     Login to your Github account.
 
