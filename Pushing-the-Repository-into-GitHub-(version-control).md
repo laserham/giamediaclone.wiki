@@ -47,4 +47,8 @@ The screen you should be seeing now on Github is titled 'Quick setup — if you�
     Go back to the folder/repository screen on Github that you just left, and refresh it. The title 'Quick setup — if you’ve done this kind of thing before' should disappear, and you should see your files there.
 
 ### Creating Login Tokens ###
-words
+Login tokens act as a temporary password - you simply create one, give it the appropriate permissions, and then save it in a word document. The token lasts a set amount of time and can be copied and pasted into the command shell when you are asked to provide a password. 
+
+To create one, go to your profile icon, right click, and select settings. 
+
+From there, go to the bottom of the list of options on the left hand side and find <>Developer Settings. From there, follow the instructions to Generate a new PAT. Ensure that you save the token in a word document (if you forget, you can simply generate a new one next time).
