@@ -24,27 +24,27 @@ finally, commit this with ``git commit -m initial commit``
 
 ### Step 2. Create a remote, empty folder/repository on Github. ### 
 
-    Login to your Github account.
+Login to your Github account.
 
-    At the top right of any Github page, you should see a '+' icon. Click that, then select 'New Repository'.
+At the top right of any Github page, you should see a '+' icon. Click that, then select 'New Repository'.
 
-    Give your repository a name--ideally the same name as your local project. You need the connection to be clear when you are revisiting this in the future.
+Give your repository a name--ideally the same name as your local project. You need the connection to be clear when you are revisiting this in the future.
 
-    Click 'Create Repository'. The next screen you see will be important, so don't close it.
+Click 'Create Repository'. The next screen you see will be important, so don't close it.
 
 ### Step 3. Connect Local Files to Github ###
 The screen you should be seeing now on Github is titled 'Quick setup — if you’ve done this kind of thing before'.
 
-    Copy the link in the input right beneath the title, it should look something like this: https://github.com/yourname/yourproject.git
-    This is the web address that your local folder will use to push its contents to the remote folder on Github.
+Copy the link in the input right beneath the title, it should look something like this: https://github.com/yourname/yourproject.git
+This is the web address that your local folder will use to push its contents to the remote folder on Github.
 
-    Go back to your project in the terminal/command line.
+Go back to your project in the terminal/command line.
 
-    In your terminal/command line, type git remote add origin [copied web address] Example: git remote add origin https://github.com/yourname/yourproject.git
+In your terminal/command line, type git remote add origin [copied web address] Example: git remote add origin https://github.com/yourname/yourproject.git
 
-    Push your branch to Github: git push -u origin main
+Push your branch to Github: ``git push -u origin main``
 
-    Go back to the folder/repository screen on Github that you just left, and refresh it. The title 'Quick setup — if you’ve done this kind of thing before' should disappear, and you should see your files there.
+Go back to the folder/repository screen on Github that you just left, and refresh it. The title 'Quick setup — if you’ve done this kind of thing before' should disappear, and you should see your files there.
 
 ### Creating Login Tokens ###
 Login tokens act as a temporary password - you simply create one, give it the appropriate permissions, and then save it in a word document. The token lasts a set amount of time and can be copied and pasted into the command shell when you are asked to provide a password. 
