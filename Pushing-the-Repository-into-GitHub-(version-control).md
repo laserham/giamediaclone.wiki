@@ -1,5 +1,3 @@
-**test topic**
-
 ### Step 1. Create Local Git Files ###
 
 1. Create your Git Directory - Initialize the repository. The goal here is to create the directory that you will be pushing into Github. This is different from your working directory that will contain all of your changes in real time. When you push your changes, it will alter this directory to match your working director and then you will commit these changes to Github (where one may pull the changes from). 
