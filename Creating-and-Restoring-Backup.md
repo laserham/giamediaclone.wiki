@@ -1,12 +1,10 @@
-1.
-
-2. Restoring the backup is the final step of the setup, which will restore all of the data required to turn this drupalvm into GIAMedia with the GIAMedia software and dependencies installed. You are now ready to restore a site configuration and database to get a functional but essentially empty site running. There are three compressed files that form the backup packet:
+1. Version control does not maintain the data contained within the content management system. In order to fully backup a repository, you will need to create a package with all of the SQL data. This can be one by creating these files to restore your functional but essentially empty site running. There are three compressed files that form the backup packet:
 
     drupal_db_dump_sql.gz
     drupal_web_backup.tar.gz
     drupal_private_backup.tar.gz
 
-The first two are the most important. The “db_dump” contains a backup of the GIAMedia site’s database. The “web_backup” contains an archive of the GIAMedia’s site software and configuration files. Although, the provisioning steps completed so far have put most of the software in place, some of the configuration customizations required would have to be reapplied (see “Full Details” below) but can be restored more quickly using this file. Download the backup files and store them in the giamedia/backups folder.
+2. The first two are the most important. The “db_dump” contains a backup of the GIAMedia site’s database. The “web_backup” contains an archive of the GIAMedia’s site software and configuration files. Although, the provisioning steps completed so far have put most of the software in place, some of the configuration customizations required would have to be reapplied (see “Full Details” below) but can be restored more quickly using this file. Download the backup files and store them in the giamedia/backups folder.
 
 Connect to a shell in the VM (vagrant ssh) and using the command line with the giamedia folder as your current working directory, run the following commands:
 
