@@ -1,13 +1,15 @@
+### Install and Run Dependencies ###
 1. [Install Vagrant](https://www.vagrantup.com/downloads.html).
    
 2. [Install VirtualBox](https://www.virtualbox.org/wiki/Downloads).
 
-3. Run the command shell, then enter command:
+3. Run the command shell 
+then enter command:
 
 ``vagrant --version``
 >Should display a valid version number if vagrant is installed properly.
    
-4. Create a folder to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
+4. Create a folder ### to hold the guest system (drupal VM) definition. This describes the base VM to be created and the setup of the Drupal web server within that VM once it has been setup. Using the cygwin shell window, make that folder your working directory:
         
 ``cd /cygdrive/c/projects/vb_box_defs``
 >Note that Unix-like shells, including cygwin’s bash shell, use forward slash (/) as a separator in folder paths instead of the backslash used in Windows (\).
@@ -31,7 +33,7 @@
 
 >The first time you set up a VM using Vagrant, it will attempt to set up virtual networking (within your host computer). This is necessary so that your >browser and terminal window can connect to the VM. You will probably be prompted to enter an administrative password on your host computer to grant >permission for this virtual network to be set up.
 
-
+### Connect your Working Cite to the Command Shell ###
 8. Now connect to a command shell on the vagrant VM using
 ``vagrant ssh``. The VM is a contained virtual machine running Linux. When you connect to it, you will be running a bash shell for the vagrant user account on that machine. That account is used in this VM to run the Drupal web service so, when connected using the vagrant account, you have the required permissions to adjust the configuration of the web site using shell commands. Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites. Now that the VM is running, it is also running the DrupalVM web sites and has been connected to a virtual network within your (real) computer. Therefore, you should be able to connect your web browser to this local server. Depending on your computer’s operating system, the provisioning of the VM may have set up host names so that your browser will recognize new web addresses for the DrupalVM websites.
 
