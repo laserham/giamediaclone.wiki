@@ -1,4 +1,6 @@
-Restoring the backup is the final step of the setup, which will restore all of the data required to turn this drupalvm into GIAMedia with the GIAMedia software and dependencies installed. You are now ready to restore a site configuration and database to get a functional but essentially empty site running. There are three compressed files that form the backup packet:
+1.
+
+2. Restoring the backup is the final step of the setup, which will restore all of the data required to turn this drupalvm into GIAMedia with the GIAMedia software and dependencies installed. You are now ready to restore a site configuration and database to get a functional but essentially empty site running. There are three compressed files that form the backup packet:
 
     drupal_db_dump_sql.gz
     drupal_web_backup.tar.gz
