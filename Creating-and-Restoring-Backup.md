@@ -1,3 +1,6 @@
+### Explanation ###
+GIAMedia has ignore files that will prevent this data from entering github (for security and reasons?)
+
 ### Step 1. Create Backups ###
 Version control does not maintain the data contained within the content management system. In order to fully backup a repository, you will need to create a package with all of the SQL data. This can be one by creating these files to restore your functional but essentially empty site running. There are three compressed files that form the backup packet:
 
